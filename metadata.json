@@ -1,0 +1,6 @@
+{
+  "name": "SV FITCOUPLE MDU",
+  "description": "Discover personalized wellness guidance, nutrition awareness, fitness support and healthy lifestyle programmes at SV FITCOUPLE MDU with Seetha and Vinoth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
