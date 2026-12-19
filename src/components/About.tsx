@@ -128,7 +128,7 @@ export function About({ lang, onNavigate }: AboutProps) {
             <button
               type="button"
               onClick={() => onNavigate('coaching')}
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-deep text-ivory px-8 py-4 font-label text-sm font-bold whitespace-nowrap transition-all duration-150 hover:bg-emerald-hover hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-deep cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-emerald-deep text-ivory px-6 sm:px-8 py-3.5 sm:py-4 font-label text-xs sm:text-sm font-bold text-center sm:whitespace-nowrap transition-all duration-150 hover:bg-emerald-hover hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-deep cursor-pointer"
             >
               <span>
                 {lang === 'en' ? 'GET TO KNOW YOUR COACHES' : 'உங்கள் பயிற்சியாளர்களைப் பற்றி அறியுங்கள்'}

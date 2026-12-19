@@ -12,7 +12,7 @@ export function Hero({ lang, onNavigate }: HeroProps) {
     <>
       <section
         id="home"
-        className="relative min-h-[92vh] flex items-center bg-obsidian pt-32 sm:pt-36 lg:pt-52 pb-16 lg:pb-32 overflow-hidden"
+        className="relative min-h-[92vh] flex items-center bg-obsidian pt-24 sm:pt-32 lg:pt-52 pb-14 sm:pb-16 lg:pb-32 overflow-hidden"
       >
         <SafeImage
           src={IMAGES.heroBg}
@@ -29,16 +29,16 @@ export function Hero({ lang, onNavigate }: HeroProps) {
           className="pointer-events-none absolute -top-24 right-1/4 w-96 h-96 rounded-full bg-champagne/20 blur-3xl animate-golden-shimmer"
         />
 
-        <div className="relative max-w-7xl mx-auto px-6 md:px-12 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 md:px-12 w-full grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Hero Left Copy */}
-          <div className="lg:col-span-7 flex flex-col gap-6">
-            <p className="animate-hero-in self-start font-label text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-champagne border-b border-champagne/40 pb-2">
+          <div className="lg:col-span-7 flex flex-col gap-5 sm:gap-6">
+            <p className="animate-hero-in self-start font-label text-xs sm:text-sm font-bold uppercase tracking-[0.14em] sm:tracking-[0.2em] text-champagne border-b border-champagne/40 pb-2">
               {lang === 'en'
                 ? 'YOUR JOURNEY TO BETTER LIVING BEGINS HERE'
                 : 'சிறந்த வாழ்க்கைக்கான உங்கள் பயணம் இங்கே தொடங்குகிறது'}
             </p>
 
-            <h1 className="animate-hero-in animate-hero-delay-1 font-cinzel text-[34px] leading-[1.12] sm:text-[50px] lg:text-[60px] lg:leading-[1.08] font-black tracking-[0.02em] text-ivory text-balance drop-shadow-[0_4px_24px_rgba(0,0,0,0.65)]">
+            <h1 className="animate-hero-in animate-hero-delay-1 font-cinzel text-[28px] leading-[1.18] sm:text-[46px] lg:text-[60px] lg:leading-[1.08] font-black tracking-[0.02em] text-ivory text-balance drop-shadow-[0_4px_24px_rgba(0,0,0,0.65)]">
               {lang === 'en' ? 'FEEL BETTER.' : 'சிறப்பாக உணருங்கள்.'}{' '}
               <span className="block sm:inline font-playfair italic font-extrabold bg-gradient-to-r from-pure-white via-champagne-soft to-champagne bg-clip-text text-transparent drop-shadow-[0_2px_18px_rgba(229,199,107,0.35)]">
                 {lang === 'en' ? 'LIVE HEALTHIER.' : 'ஆரோக்கியமாக வாழுங்கள்.'}
@@ -47,18 +47,18 @@ export function Hero({ lang, onNavigate }: HeroProps) {
             </h1>
 
             <div className="animate-hero-in animate-hero-delay-2 flex flex-col gap-4 max-w-xl border-l-2 border-champagne/75 pl-4">
-              <p className="font-display text-lg md:text-xl font-semibold text-ivory/95 leading-relaxed">
+              <p className="font-display text-base sm:text-lg md:text-xl font-semibold text-ivory/95 leading-relaxed">
                 {lang === 'en'
                   ? "A healthier life doesn't happen overnight. It begins with small choices, better habits and the right guidance."
                   : 'ஆரோக்கியமான வாழ்க்கை ஒரே இரவில் உருவாகாது. அது சிறிய தேர்வுகள், நல்ல பழக்கங்கள் மற்றும் சரியான வழிகாட்டுதலுடன் தொடங்குகிறது.'}
               </p>
             </div>
 
-            <div className="animate-hero-in animate-hero-delay-3 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-4 pt-1">
+            <div className="animate-hero-in animate-hero-delay-3 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 pt-1">
               <button
                 type="button"
                 onClick={() => onNavigate('contact')}
-                className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-champagne via-champagne-soft to-champagne text-obsidian px-6 sm:px-8 py-4 font-label text-sm font-extrabold tracking-wide whitespace-nowrap shadow-[0_8px_28px_rgba(229,199,107,0.32)] transition-all duration-150 hover:brightness-105 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne cursor-pointer"
+                className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-champagne via-champagne-soft to-champagne text-obsidian px-5 sm:px-8 py-3.5 sm:py-4 font-label text-xs sm:text-sm font-extrabold tracking-wide text-center sm:whitespace-nowrap shadow-[0_8px_28px_rgba(229,199,107,0.32)] transition-all duration-150 hover:brightness-105 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne cursor-pointer"
               >
                 <span>
                   {lang === 'en'
@@ -71,7 +71,7 @@ export function Hero({ lang, onNavigate }: HeroProps) {
               <button
                 type="button"
                 onClick={() => onNavigate('programmes')}
-                className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-obsidian-card/85 backdrop-blur-sm text-ivory border-2 border-champagne/60 px-6 sm:px-8 py-4 font-label text-sm font-bold tracking-wide whitespace-nowrap transition-all duration-150 hover:border-champagne hover:text-champagne hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne cursor-pointer"
+                className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-obsidian-card/85 backdrop-blur-sm text-ivory border-2 border-champagne/60 px-5 sm:px-8 py-3.5 sm:py-4 font-label text-xs sm:text-sm font-bold tracking-wide text-center sm:whitespace-nowrap transition-all duration-150 hover:border-champagne hover:text-champagne hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne cursor-pointer"
               >
                 {lang === 'en' ? 'Explore Our Programmes' : 'எங்கள் திட்டங்களைப் பாருங்கள்'}
               </button>

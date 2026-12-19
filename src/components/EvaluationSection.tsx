@@ -129,7 +129,7 @@ export function EvaluationSection({ lang, onBookEvaluation }: EvaluationSectionP
           <button
             type="button"
             onClick={() => onBookEvaluation('Free Wellness Evaluation')}
-            className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-obsidian text-champagne px-6 sm:px-8 py-4 font-label text-sm font-bold whitespace-nowrap transition-all duration-150 hover:bg-emerald-deep hover:text-ivory hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-obsidian shadow-lg cursor-pointer"
+            className="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-obsidian text-champagne px-5 sm:px-8 py-3.5 sm:py-4 font-label text-xs sm:text-sm font-bold text-center sm:whitespace-nowrap transition-all duration-150 hover:bg-emerald-deep hover:text-ivory hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-obsidian shadow-lg cursor-pointer"
           >
             {lang === 'en'
               ? 'BOOK YOUR FREE WELLNESS EVALUATION'
@@ -153,7 +153,7 @@ export function EvaluationSection({ lang, onBookEvaluation }: EvaluationSectionP
           onClick={() => setSelectedMetric(null)}
         >
           <div
-            className="relative w-full max-w-lg rounded-3xl bg-ivory text-obsidian border-2 border-champagne/60 p-6 sm:p-8 shadow-2xl flex flex-col gap-5"
+            className="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-3xl bg-ivory text-obsidian border-2 border-champagne/60 p-6 sm:p-8 shadow-2xl flex flex-col gap-5"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-4">

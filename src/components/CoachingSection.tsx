@@ -135,8 +135,8 @@ export function CoachingSection({ lang, onNavigate }: CoachingSectionProps) {
           </div>
 
           {/* Quote Banner */}
-          <div className="bg-[#162D18]/95 text-ivory rounded-3xl border-2 border-champagne/60 p-8 md:p-12 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-xl">
-            <p className="font-headline text-[22px] leading-[30px] font-bold text-ivory">
+          <div className="bg-[#162D18]/95 text-ivory rounded-3xl border-2 border-champagne/60 p-6 sm:p-8 md:p-12 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-xl">
+            <p className="font-headline text-xl sm:text-[22px] leading-[30px] font-bold text-ivory">
               {lang === 'en'
                 ? '"Your goals are personal. Your guidance should be personal too."'
                 : '"உங்கள் இலக்குகள் தனிப்பட்டவை. உங்கள் வழிகாட்டுதலும் தனிப்பட்டதாகவே இருக்க வேண்டும்."'}
@@ -144,7 +144,7 @@ export function CoachingSection({ lang, onNavigate }: CoachingSectionProps) {
             <button
               type="button"
               onClick={() => onNavigate('contact')}
-              className="inline-flex items-center justify-center gap-2 shrink-0 rounded-full bg-champagne text-obsidian px-6 sm:px-8 py-4 font-label text-sm font-bold whitespace-nowrap transition-all duration-150 hover:bg-champagne-soft hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 shrink-0 rounded-full bg-champagne text-obsidian px-5 sm:px-8 py-3.5 sm:py-4 font-label text-xs sm:text-sm font-bold text-center sm:whitespace-nowrap transition-all duration-150 hover:bg-champagne-soft hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne cursor-pointer"
             >
               <Leaf className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>

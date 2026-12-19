@@ -352,7 +352,7 @@ export function ContactSection({
             <div className="flex flex-col gap-4">
               <button
                 type="submit"
-                className="w-full sm:w-auto sm:self-start inline-flex items-center justify-center gap-2 rounded-full bg-obsidian text-champagne px-8 py-4 font-label text-sm font-extrabold tracking-wide whitespace-nowrap transition-all duration-150 hover:bg-emerald-deep hover:text-ivory hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-obsidian shadow-md cursor-pointer"
+                className="w-full sm:w-auto sm:self-start inline-flex items-center justify-center gap-2 rounded-full bg-obsidian text-champagne px-5 sm:px-8 py-3.5 sm:py-4 font-label text-xs sm:text-sm font-extrabold tracking-wide text-center sm:whitespace-nowrap transition-all duration-150 hover:bg-emerald-deep hover:text-ivory hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-obsidian shadow-md cursor-pointer"
               >
                 {lang === 'en'
                   ? 'BEGIN MY WELLNESS JOURNEY'
@@ -381,12 +381,12 @@ export function ContactSection({
                     href={whatsappMessageUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-1.5 rounded-full bg-emerald-deep text-ivory px-5 py-2.5 font-label text-xs font-bold whitespace-nowrap hover:bg-emerald-hover transition-colors shrink-0"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 rounded-full bg-emerald-deep text-ivory px-5 py-2.5 font-label text-xs font-bold text-center sm:whitespace-nowrap hover:bg-emerald-hover transition-colors shrink-0"
                   >
                     <span>
                       {lang === 'en' ? 'Send on WhatsApp' : 'வாட்ஸ்அப்பில் அனுப்பு'}
                     </span>
-                    <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                    <ArrowUpRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                   </a>
                 </div>
               )}
